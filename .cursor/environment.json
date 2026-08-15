@@ -1,0 +1,4 @@
+{
+  "name": "auto-upload-survey-updates",
+  "install": "node scripts/validate-version.mjs"
+}
